@@ -1,0 +1,8 @@
+{
+  "name": "Cosmic Quantum Observatory",
+  "description": "Interactive 3D web portfolio world for Javohirbek Asqarov (Jasper) — Full-Stack AI & SaaS Architect, featuring procedural Three.js orbital project stations and Genie 4 live world streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
